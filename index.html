@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year Cat</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #0b132b; /* Темно-синий новогодний фон */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden; /* Чтобы не было полос прокрутки из-за снега */
+        }
+        img {
+            max-width: 70%;
+            cursor: pointer;
+            border: 5px solid white;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(255,255,255,0.5);
+            z-index: 10;
+        }
+        #message {
+            display: none;
+            font-size: 2.5rem;
+            color: #ffffff;
+            text-shadow: 0 0 10px #ff0000;
+            margin-top: 20px;
+            font-weight: bold;
+            text-align: center;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="cat.gif" alt="Кот" onclick="showMessage()">
+    <div id="message">🎄 Happy New Year! 🎅</div>
+
+    <script src="https://unpkg.com/magic-snowflakes/dist/snowflakes.min.js"></script>
+    <script>
+        // Инициализация снежинок
+        var snowflakes = new Snowflakes({ color: '#ffffff', count: 50 });
+
+        function showMessage() {
+            document.getElementById('message').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
